@@ -1,0 +1,107 @@
+/* Paleta: verde + branco + cinza suave */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #f80000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #000000;
+}
+
+/* Conteúdo geral */
+main {
+    padding: 20px;
+}
+
+.conteudo {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Rodapé */
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 60px;
+    margin-top: 500px;
+}
+
+/* Formulários */
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+.btn {
+    background-color: #2f9145;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #1f6a30;
+}
+
+/* Login centralizado */
+.login-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* Tabela */
+table {
+    border-collapse: collapse;
+    margin-top: 15px;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #ff0000;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #ffffff;
+    color: white;
+}
